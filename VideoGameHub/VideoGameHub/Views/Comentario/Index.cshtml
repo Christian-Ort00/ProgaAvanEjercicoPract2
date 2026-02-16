@@ -1,0 +1,27 @@
+﻿@model List<VideoGameHub.Models.Comentario>
+
+<h2>Comentarios</h2>
+
+<a asp-controller="Comentario"
+   asp-action="Crear"
+   class="btn btn-primary mb-3">
+    ➕ Nuevo Comentario
+</a>
+
+<table class="table table-striped">
+    <tr>
+        <th>Videojuego</th>
+        <th>Comentario</th>
+        <th>Valoración</th>
+        <th>Fecha</th>
+    </tr>
+    @foreach (var c in Model)
+    {
+        <tr>
+            <td>@c.Videojuego.Titulo</td>
+            <td>@c.TextoComentario</td>
+            <td>@c.Valoracion</td>
+            <td>@c.Fecha.ToShortDateString()</td>
+        </tr>
+    }
+</table>

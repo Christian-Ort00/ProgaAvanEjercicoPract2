@@ -1,0 +1,619 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\repositories\\comentariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\repositories\\comentariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\comentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\comentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\repositories\\icomentariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\repositories\\icomentariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\controllers\\comentariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\controllers\\comentariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\controllers\\videojuegocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\controllers\\videojuegocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\ivideojuegoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\ivideojuegoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\videojuegoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\videojuegoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\repositories\\videojuegorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\repositories\\videojuegorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\videojuego\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\videojuego\\editar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\videojuego\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\videojuego\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\videojuego\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\videojuego\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\repositories\\ivideojuegorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\repositories\\ivideojuegorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\models\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\models\\comentario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\controllers\\desarrolladorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\controllers\\desarrolladorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\models\\desarrollador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\models\\desarrollador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\comentario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\comentario\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\models\\videojuegoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\models\\videojuegoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\models\\comentarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\models\\comentarioviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\icomentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\icomentarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\comentario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\comentario\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\migrations\\20260215232755_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\migrations\\20260215232755_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\desarrolladorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\desarrolladorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\repositories\\desarrolladorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\repositories\\desarrolladorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\repositories\\idesarrolladorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\repositories\\idesarrolladorrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\desarrollador\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\desarrollador\\crear.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\views\\desarrollador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\views\\desarrollador\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\fileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\ifileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\models\\videojuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\models\\videojuego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|c:\\users\\usuario\\documents\\u fidelitas\\progra avanzada\\videogamehub\\videogamehub\\services\\idesarrolladorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B9CE7F94-0EE5-5573-0E8D-1F0E29332D67}|VideoGameHub\\VideoGameHub.csproj|solutionrelative:videogamehub\\services\\idesarrolladorservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Editar.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Videojuego\\Editar.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Videojuego\\Editar.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Videojuego\\Editar.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Videojuego\\Editar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-16T03:01:02.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260215232755_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Migrations\\20260215232755_Inicial.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Migrations\\20260215232755_Inicial.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Migrations\\20260215232755_Inicial.cs",
+              "RelativeToolTip": "VideoGameHub\\Migrations\\20260215232755_Inicial.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T23:27:55.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VideojuegoService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\VideojuegoService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\VideojuegoService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\VideojuegoService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\VideojuegoService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:22:03.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ComentarioController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\ComentarioController.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Controllers\\ComentarioController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\ComentarioController.cs",
+              "RelativeToolTip": "VideoGameHub\\Controllers\\ComentarioController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T22:31:49.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VideojuegoController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\VideojuegoController.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Controllers\\VideojuegoController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\VideojuegoController.cs",
+              "RelativeToolTip": "VideoGameHub\\Controllers\\VideojuegoController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAswDsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:27:38.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:52:24.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Videojuego\\Index.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Videojuego\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Videojuego\\Index.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Videojuego\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:45:51.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DesarrolladorController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\DesarrolladorController.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Controllers\\DesarrolladorController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\DesarrolladorController.cs",
+              "RelativeToolTip": "VideoGameHub\\Controllers\\DesarrolladorController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T22:40:23.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "VideoGameHub\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T03:47:08.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IVideojuegoService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IVideojuegoService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\IVideojuegoService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IVideojuegoService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\IVideojuegoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:21:49.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VideojuegoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\VideojuegoRepository.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Repositories\\VideojuegoRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\VideojuegoRepository.cs",
+              "RelativeToolTip": "VideoGameHub\\Repositories\\VideojuegoRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwCkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:32:33.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DesarrolladorService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\DesarrolladorService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\DesarrolladorService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\DesarrolladorService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\DesarrolladorService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:16:48.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ComentarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\ComentarioService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\ComentarioService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\ComentarioService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\ComentarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:01:00.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ComentarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\ComentarioRepository.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Repositories\\ComentarioRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\ComentarioRepository.cs",
+              "RelativeToolTip": "VideoGameHub\\Repositories\\ComentarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T04:45:34.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "DesarrolladorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\DesarrolladorRepository.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Repositories\\DesarrolladorRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\DesarrolladorRepository.cs",
+              "RelativeToolTip": "VideoGameHub\\Repositories\\DesarrolladorRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:25:12.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Desarrollador.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\Desarrollador.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Models\\Desarrollador.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\Desarrollador.cs",
+              "RelativeToolTip": "VideoGameHub\\Models\\Desarrollador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:11:24.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IDesarrolladorRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\IDesarrolladorRepository.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Repositories\\IDesarrolladorRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\IDesarrolladorRepository.cs",
+              "RelativeToolTip": "VideoGameHub\\Repositories\\IDesarrolladorRepository.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:25:28.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Program.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Program.cs",
+              "RelativeToolTip": "VideoGameHub\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:20:40.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IVideojuegoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\IVideojuegoRepository.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Repositories\\IVideojuegoRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\IVideojuegoRepository.cs",
+              "RelativeToolTip": "VideoGameHub\\Repositories\\IVideojuegoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T05:32:15.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Data\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Data\\AppDBContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Data\\AppDBContext.cs",
+              "RelativeToolTip": "VideoGameHub\\Data\\AppDBContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T03:47:29.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\appsettings.json",
+              "RelativeDocumentMoniker": "VideoGameHub\\appsettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\appsettings.json",
+              "RelativeToolTip": "VideoGameHub\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-12T04:35:37.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Desarrollador\\Crear.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Desarrollador\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Desarrollador\\Crear.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Desarrollador\\Crear.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwCEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:46:50.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Comentario\\Crear.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Comentario\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Comentario\\Crear.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Comentario\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:46:25.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Comentario\\Index.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Comentario\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Comentario\\Index.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Comentario\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:46:35.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Crear.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Videojuego\\Crear.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Videojuego\\Crear.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Videojuego\\Crear.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Videojuego\\Crear.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:46:06.889Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Desarrollador\\Index.cshtml",
+              "RelativeDocumentMoniker": "VideoGameHub\\Views\\Desarrollador\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Views\\Desarrollador\\Index.cshtml",
+              "RelativeToolTip": "VideoGameHub\\Views\\Desarrollador\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-02-15T22:45:14.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IFileService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IFileService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\IFileService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IFileService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\IFileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:01:35.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Comentario.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\Comentario.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Models\\Comentario.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\Comentario.cs",
+              "RelativeToolTip": "VideoGameHub\\Models\\Comentario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:09:12.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FileService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\FileService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\FileService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\FileService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\FileService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:01:44.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ComentarioViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\ComentarioViewModel.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Models\\ComentarioViewModel.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\ComentarioViewModel.cs",
+              "RelativeToolTip": "VideoGameHub\\Models\\ComentarioViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:45:53.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "VideojuegoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\VideojuegoViewModel.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Models\\VideojuegoViewModel.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\VideojuegoViewModel.cs",
+              "RelativeToolTip": "VideoGameHub\\Models\\VideojuegoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:36:47.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Videojuego.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\Videojuego.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Models\\Videojuego.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Models\\Videojuego.cs",
+              "RelativeToolTip": "VideoGameHub\\Models\\Videojuego.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T04:06:51.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IDesarrolladorService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IDesarrolladorService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\IDesarrolladorService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IDesarrolladorService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\IDesarrolladorService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:02:11.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IComentarioService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IComentarioService.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Services\\IComentarioService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Services\\IComentarioService.cs",
+              "RelativeToolTip": "VideoGameHub\\Services\\IComentarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T21:00:46.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IComentarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\IComentarioRepository.cs",
+              "RelativeDocumentMoniker": "VideoGameHub\\Repositories\\IComentarioRepository.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Documents\\U FIDELITAS\\Progra Avanzada\\VideoGameHub\\VideoGameHub\\Repositories\\IComentarioRepository.cs",
+              "RelativeToolTip": "VideoGameHub\\Repositories\\IComentarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T04:43:54.672Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

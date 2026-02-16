@@ -1,0 +1,32 @@
+﻿@model List<VideoGameHub.Models.Videojuego>
+
+<h2>Videojuegos</h2>
+
+<a asp-controller="Videojuego" asp-action="Crear" class="btn btn-primary mb-3">
+    ➕ Nuevo Videojuego
+</a>
+
+<table class="table table-striped">
+    <tr>
+        <th>Imagen</th>
+        <th>Título</th>
+        <th>Precio</th>
+        <th>Género</th>
+        <th>Desarrollador</th>
+        <th>Acciones</th>
+    </tr>
+    @foreach (var v in Model)
+    {
+        <tr>
+            <td><img src="@v.Imagen" alt="@v.Titulo" width="80" /></td>
+            <td>@v.Titulo</td>
+            <td>@v.Precio</td>
+            <td>@v.Genero</td>
+            <td>@v.Desarrollador.Nombre</td>
+            <td>
+                <a asp-action="Editar" asp-route-id="@v.Id" class="btn btn-warning btn-sm">Editar</a>
+                <a asp-action="Eliminar" asp-route-id="@v.Id" class="btn btn-danger btn-sm">Eliminar</a>
+            </td>
+        </tr>
+    }
+</table>

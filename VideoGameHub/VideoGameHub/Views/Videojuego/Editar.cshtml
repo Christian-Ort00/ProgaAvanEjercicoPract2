@@ -1,0 +1,48 @@
+﻿@model VideoGameHub.Models.VideojuegoViewModel
+@{
+    ViewData["Title"] = "Editar";
+}
+<div class="container mt-4">
+    <h2 class="mb-4">Editar Videojuego</h2>
+    <form asp-action="Editar" asp-controller="Videojuego" method="post" enctype="multipart/form-data" class="card p-4 shadow-sm">
+        <div class="mb-3">
+            <label asp-for="Titulo" class="form-label">Título</label>
+            <input asp-for="Titulo" class="form-control" />
+            <span asp-validation-for="Titulo" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Precio" class="form-label">Precio</label>
+            <input asp-for="Precio" class="form-control" type="number" step="0.01" />
+            <span asp-validation-for="Precio" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Genero" class="form-label">Género</label>
+            <input asp-for="Genero" class="form-control" />
+            <span asp-validation-for="Genero" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Imagen" class="form-label">Imagen (opcional - dejar vacío para mantener la actual)</label>
+            <input asp-for="Imagen" class="form-control" type="file" />
+            <span asp-validation-for="Imagen" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="DesarrolladorID" class="form-label">Desarrollador</label>
+            <select asp-for="DesarrolladorID"
+                    class="form-select"
+                    asp-items="@(new SelectList(Model.Desarrolladores, "Id", "Nombre"))">
+                <option value="">Seleccione un desarrollador</option>
+            </select>
+            <span asp-validation-for="DesarrolladorID" class="text-danger"></span>
+        </div>
+        <div class="d-flex justify-content-between">
+            <a asp-action="Index"
+               asp-controller="Videojuego"
+               class="btn btn-outline-secondary">
+                ⬅ Volver
+            </a>
+            <button type="submit" class="btn btn-success">
+                ✔ Actualizar Videojuego
+            </button>
+        </div>
+    </form>
+</div>

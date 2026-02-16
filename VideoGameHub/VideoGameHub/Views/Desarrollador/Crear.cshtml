@@ -1,0 +1,34 @@
+﻿@model VideoGameHub.Models.Desarrollador
+@{
+    ViewData["Title"] = "Registrar Desarrollador";
+}
+<div class="container mt-4">
+    <h2 class="mb-4">🏢 Nuevo Desarrollador</h2>
+    <form asp-action="Crear" asp-controller="Desarrollador" method="post" class="card p-4 shadow-sm">
+        <div class="mb-3">
+            <label asp-for="Nombre" class="form-label">Nombre</label>
+            <input asp-for="Nombre" class="form-control" />
+            <span asp-validation-for="Nombre" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="Pais" class="form-label">País</label>
+            <input asp-for="Pais" class="form-control" />
+            <span asp-validation-for="Pais" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="SitioWeb" class="form-label">Sitio Web</label>
+            <input asp-for="SitioWeb" class="form-control" />
+            <span asp-validation-for="SitioWeb" class="text-danger"></span>
+        </div>
+        <div class="d-flex justify-content-between">
+            <a asp-action="Index"
+               asp-controller="Desarrollador"
+               class="btn btn-outline-secondary">
+                ⬅ Volver
+            </a>
+            <button type="submit" class="btn btn-success">
+                ✔ Registrar Desarrollador
+            </button>
+        </div>
+    </form>
+</div>
